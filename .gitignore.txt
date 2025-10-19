@@ -1,0 +1,26 @@
+# Archivos y carpetas que Visual Studio genera automáticamente
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.db
+*.pdb
+*.tmp
+*.bak
+*.zip
+*.rar
+*.exe
+*.dll
+*.mdb
+*.vscode/
+
+# Archivos de configuración del usuario
+*.userprefs
+*.csproj.user
+
+# Carpetas de publicación o empaquetado
+publish/
+TestResults/

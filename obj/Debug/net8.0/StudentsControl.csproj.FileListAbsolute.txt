@@ -1,0 +1,14 @@
+C:\Users\Wander\source\repos\StudentsControl\bin\Debug\net8.0\StudentsControl.exe
+C:\Users\Wander\source\repos\StudentsControl\bin\Debug\net8.0\StudentsControl.deps.json
+C:\Users\Wander\source\repos\StudentsControl\bin\Debug\net8.0\StudentsControl.runtimeconfig.json
+C:\Users\Wander\source\repos\StudentsControl\bin\Debug\net8.0\StudentsControl.dll
+C:\Users\Wander\source\repos\StudentsControl\bin\Debug\net8.0\StudentsControl.pdb
+C:\Users\Wander\source\repos\StudentsControl\obj\Debug\net8.0\StudentsControl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wander\source\repos\StudentsControl\obj\Debug\net8.0\StudentsControl.AssemblyInfoInputs.cache
+C:\Users\Wander\source\repos\StudentsControl\obj\Debug\net8.0\StudentsControl.AssemblyInfo.cs
+C:\Users\Wander\source\repos\StudentsControl\obj\Debug\net8.0\StudentsControl.csproj.CoreCompileInputs.cache
+C:\Users\Wander\source\repos\StudentsControl\obj\Debug\net8.0\StudentsControl.dll
+C:\Users\Wander\source\repos\StudentsControl\obj\Debug\net8.0\refint\StudentsControl.dll
+C:\Users\Wander\source\repos\StudentsControl\obj\Debug\net8.0\StudentsControl.pdb
+C:\Users\Wander\source\repos\StudentsControl\obj\Debug\net8.0\StudentsControl.genruntimeconfig.cache
+C:\Users\Wander\source\repos\StudentsControl\obj\Debug\net8.0\ref\StudentsControl.dll
